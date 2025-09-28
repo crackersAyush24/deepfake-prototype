@@ -7,9 +7,7 @@ import tempfile
 import time
 from PIL import Image
 
-# ----------------------------
-# Initialize MTCNN detector
-# ----------------------------
+
 detector = MTCNN()
 
 # Dummy deepfake detection function
@@ -27,9 +25,7 @@ def annotate_face(frame, face, fake_prob):
     cv2.putText(frame, label, (x, y-10), cv2.FONT_HERSHEY_SIMPLEX, 0.8, color, 2)
     return {"bbox": [x, y, w, h], "fake_probability": round(fake_prob, 2)}
 
-# ----------------------------
-# Image processing
-# ----------------------------
+
 def process_image(file_path):
     image = cv2.imread(file_path)
     faces = detector.detect_faces(image)

@@ -97,7 +97,7 @@ def process_video(video_path, output_dir="output"):
     
     print(f"[DONE] Video processed. Frames saved in {frames_dir}")
 
-# ---- Webcam Real-time Detection (Auto close 5 seconds) ----
+# ---- Webcam Re-time Detection (Auto close 5 seconds) ----
 def process_webcam(output_dir="output", duration=10):
     os.makedirs(output_dir, exist_ok=True)
     frames_dir = os.path.join(output_dir, "frames")
